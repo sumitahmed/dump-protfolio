@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sumit@portfolio:~$</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="terminal">
+            <div class="terminal-header">
+                <div class="buttons">
+                    <span class="button close"></span>
+                    <span class="button minimize"></span>
+                    <span class="button maximize"></span>
+                </div>
+                <div class="title">sumit@portfolio: ~</div>
+            </div>
+            
+            <div class="terminal-body" id="terminal">
+                <div class="output">
+                    <pre class="ascii-art">
+  ____                        _ _     
+ / ___| _   _ _ __ ___  _ __ (_) |_   
+ \___ \| | | | '_ ` _ \| '_ \| | __|  
+  ___) | |_| | | | | | | | | | | |_   
+ |____/ \__,_|_| |_| |_|_| |_|_|\__|  
+                                      
+Welcome to my terminal portfolio!
+                    </pre>
+                </div>
+
+                <div class="output">
+                    <p class="info">Type <span class="highlight">'help'</span> to see available commands.</p>
+                </div>
+
+                <div id="history"></div>
+
+                <div class="input-line">
+                    <span class="prompt">visitor@sumit:~$</span>
+                    <input type="text" id="input" autofocus autocomplete="off" spellcheck="false">
+                </div>
+            </div>
+        </div>
+
+        <div class="suggestions" id="suggestions"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
